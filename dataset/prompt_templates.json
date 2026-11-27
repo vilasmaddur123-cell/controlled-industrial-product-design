@@ -1,0 +1,25 @@
+{
+  "catalog_styles": [
+    "studio product photo of a single {component_name}, {material_finish}, {visual_proportions}, {key_features}, front three-quarter view, plain white background, softbox studio lighting, sharp focus, technical industrial catalog style, 8k resolution, photorealistic",
+    "professional industrial equipment catalog photograph of {component_name}, constructed from {material_finish}, exhibiting {visual_proportions}, featuring {key_features}, isolated on clean off-white background, neutral diffuse studio illumination, crisp macro edge detail",
+    "technical product render mockup of {component_name}, {material_finish}, showing {visual_proportions} with {key_features}, centered orthographic perspective, clean seamless background, high contrast studio rim light, high fidelity mechanical precision"
+  ],
+  "negative_prompts": {
+    "standard": "extra parts, duplicate components, complex assembly, blurry, out of focus, distorted circles, warped rings, oblong ellipses where circular, text, watermark, logo, handwritten labels, dimension arrows, messy workshop, dirty surface, low resolution, artifacts, CGI cartoon, render glitch",
+    "geometry_strict": "non-concentric rings, misplaced bolt holes, uneven tooth spacing, asymmetric flanges, deformed geometry, jagged outlines, crooked axis, double bore, missing chamfers, melted metal, warped edges",
+    "environment_clean": "busy background, human hands, tools, grease stains, dark shadows, noisy floor, wooden desk, cluttered factory floor, outdoor lighting"
+  },
+  "camera_presets": {
+    "three_quarter": "front three-quarter isometric elevation, centered composition, 50mm lens equivalent, eye-level technical angle",
+    "orthographic_front": "direct front axial orthographic elevation, showing true concentric circles and face features without perspective distortion",
+    "side_elevation": "profile side elevation view showcasing longitudinal stepped diameters, keyways and thicknesses"
+  },
+  "materials_dictionary": {
+    "chrome steel": "mirror-polished chrome steel with subtle realistic specular highlights and clean radial machining traces",
+    "stainless steel": "satin brushed 316 stainless steel with fine anisotropic grain and soft metallic reflections",
+    "cast iron": "matte grey cast iron with fine sandcast micro-texture and machined contact faces",
+    "brass": "warm brushed golden bronze-brass alloy with delicate metallic luster",
+    "anodized aluminum": "bead-blasted clear silver anodized aluminum with uniform diffuse reflections",
+    "black oxide steel": "deep matte black oxide chemical finish with protective satin oiled sheen"
+  }
+}

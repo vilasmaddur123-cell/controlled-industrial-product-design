@@ -1,0 +1,14 @@
+streamlit>=1.30.0
+pillow>=10.0.0
+numpy>=1.24.0
+scikit-image>=0.22.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+requests>=2.31.0
+reportlab>=4.0.0
+# Optional deep learning dependencies for local GPU inference
+# torch>=2.1.0
+# diffusers>=0.25.0
+# transformers>=4.36.0
+# accelerate>=0.25.0
+# controlnet-aux>=0.0.7

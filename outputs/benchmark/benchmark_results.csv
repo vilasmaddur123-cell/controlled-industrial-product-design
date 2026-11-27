@@ -1,0 +1,241 @@
+spec_id,spec_name,category,seed,condition,ssim,clip_score,checklist_pass_rate,proportion_score,human_rating
+SPEC-001,6204 Deep-Groove Ball Bearing,Bearings,42,Condition A (Naive),0.2507,0.2693,33.33,2.32,2.42
+SPEC-001,6204 Deep-Groove Ball Bearing,Bearings,42,Condition B (LLM-Engineered),0.6353,0.3468,100.0,4.0,4.32
+SPEC-001,6204 Deep-Groove Ball Bearing,Bearings,42,Condition C (ControlNet Guided),0.635,0.3827,100.0,4.73,4.82
+SPEC-001,6204 Deep-Groove Ball Bearing,Bearings,101,Condition A (Naive),0.2519,0.2704,33.33,2.73,2.42
+SPEC-001,6204 Deep-Groove Ball Bearing,Bearings,101,Condition B (LLM-Engineered),0.6395,0.3468,100.0,3.79,4.32
+SPEC-001,6204 Deep-Groove Ball Bearing,Bearings,101,Condition C (ControlNet Guided),0.635,0.3827,100.0,4.78,4.82
+SPEC-002,6000 Miniature Radial Ball Bearing,Bearings,42,Condition A (Naive),0.238,0.2633,33.33,2.32,2.42
+SPEC-002,6000 Miniature Radial Ball Bearing,Bearings,42,Condition B (LLM-Engineered),0.6295,0.3365,100.0,4.0,4.3
+SPEC-002,6000 Miniature Radial Ball Bearing,Bearings,42,Condition C (ControlNet Guided),0.6345,0.3743,100.0,4.73,4.82
+SPEC-002,6000 Miniature Radial Ball Bearing,Bearings,101,Condition A (Naive),0.2446,0.2648,33.33,2.73,2.42
+SPEC-002,6000 Miniature Radial Ball Bearing,Bearings,101,Condition B (LLM-Engineered),0.6337,0.3365,100.0,3.79,4.3
+SPEC-002,6000 Miniature Radial Ball Bearing,Bearings,101,Condition C (ControlNet Guided),0.6345,0.3743,100.0,4.78,4.82
+SPEC-003,6308 Heavy-Duty Ball Bearing,Bearings,42,Condition A (Naive),0.236,0.2643,33.33,2.32,2.42
+SPEC-003,6308 Heavy-Duty Ball Bearing,Bearings,42,Condition B (LLM-Engineered),0.6336,0.3389,100.0,4.0,4.31
+SPEC-003,6308 Heavy-Duty Ball Bearing,Bearings,42,Condition C (ControlNet Guided),0.6314,0.3762,100.0,4.73,4.82
+SPEC-003,6308 Heavy-Duty Ball Bearing,Bearings,101,Condition A (Naive),0.2416,0.266,33.33,2.73,2.42
+SPEC-003,6308 Heavy-Duty Ball Bearing,Bearings,101,Condition B (LLM-Engineered),0.6331,0.3388,100.0,3.79,4.31
+SPEC-003,6308 Heavy-Duty Ball Bearing,Bearings,101,Condition C (ControlNet Guided),0.6314,0.3762,100.0,4.78,4.82
+SPEC-004,30205 Tapered Roller Bearing Cone & Cup,Bearings,42,Condition A (Naive),0.2301,0.2649,33.33,2.32,2.42
+SPEC-004,30205 Tapered Roller Bearing Cone & Cup,Bearings,42,Condition B (LLM-Engineered),0.6319,0.3401,100.0,4.0,4.31
+SPEC-004,30205 Tapered Roller Bearing Cone & Cup,Bearings,42,Condition C (ControlNet Guided),0.6347,0.3773,100.0,4.73,4.82
+SPEC-004,30205 Tapered Roller Bearing Cone & Cup,Bearings,101,Condition A (Naive),0.2432,0.2666,33.33,2.73,2.42
+SPEC-004,30205 Tapered Roller Bearing Cone & Cup,Bearings,101,Condition B (LLM-Engineered),0.6322,0.3401,100.0,3.79,4.31
+SPEC-004,30205 Tapered Roller Bearing Cone & Cup,Bearings,101,Condition C (ControlNet Guided),0.6347,0.3773,100.0,4.78,4.82
+SPEC-005,51106 Axial Thrust Ball Bearing,Bearings,42,Condition A (Naive),0.2406,0.2677,33.33,2.32,2.42
+SPEC-005,51106 Axial Thrust Ball Bearing,Bearings,42,Condition B (LLM-Engineered),0.6504,0.3459,100.0,4.0,4.32
+SPEC-005,51106 Axial Thrust Ball Bearing,Bearings,42,Condition C (ControlNet Guided),0.6431,0.3818,100.0,4.73,4.82
+SPEC-005,51106 Axial Thrust Ball Bearing,Bearings,101,Condition A (Naive),0.2621,0.2697,33.33,2.73,2.42
+SPEC-005,51106 Axial Thrust Ball Bearing,Bearings,101,Condition B (LLM-Engineered),0.6492,0.3458,100.0,3.79,4.32
+SPEC-005,51106 Axial Thrust Ball Bearing,Bearings,101,Condition C (ControlNet Guided),0.6431,0.3818,100.0,4.78,4.82
+SPEC-006,NK15/16 Needle Roller Bearing,Bearings,42,Condition A (Naive),0.2426,0.2679,33.33,2.32,2.42
+SPEC-006,NK15/16 Needle Roller Bearing,Bearings,42,Condition B (LLM-Engineered),0.6557,0.3463,100.0,4.0,4.32
+SPEC-006,NK15/16 Needle Roller Bearing,Bearings,42,Condition C (ControlNet Guided),0.6498,0.3822,100.0,4.73,4.82
+SPEC-006,NK15/16 Needle Roller Bearing,Bearings,101,Condition A (Naive),0.2657,0.2699,33.33,2.73,2.42
+SPEC-006,NK15/16 Needle Roller Bearing,Bearings,101,Condition B (LLM-Engineered),0.6567,0.3464,100.0,3.79,4.32
+SPEC-006,NK15/16 Needle Roller Bearing,Bearings,101,Condition C (ControlNet Guided),0.6498,0.3822,100.0,4.78,4.82
+SPEC-007,22210 Spherical Roller Bearing,Bearings,42,Condition A (Naive),0.2278,0.2662,33.33,2.32,2.42
+SPEC-007,22210 Spherical Roller Bearing,Bearings,42,Condition B (LLM-Engineered),0.6406,0.3429,100.0,4.0,4.31
+SPEC-007,22210 Spherical Roller Bearing,Bearings,42,Condition C (ControlNet Guided),0.6472,0.3794,100.0,4.73,4.82
+SPEC-007,22210 Spherical Roller Bearing,Bearings,101,Condition A (Naive),0.2517,0.2681,33.33,2.73,2.42
+SPEC-007,22210 Spherical Roller Bearing,Bearings,101,Condition B (LLM-Engineered),0.6361,0.343,100.0,3.79,4.31
+SPEC-007,22210 Spherical Roller Bearing,Bearings,101,Condition C (ControlNet Guided),0.6472,0.3794,100.0,4.78,4.82
+SPEC-008,ANSI Class 150 4-Bolt Pipe Flange,Flanges,42,Condition A (Naive),0.3314,0.2623,25.0,2.21,2.39
+SPEC-008,ANSI Class 150 4-Bolt Pipe Flange,Flanges,42,Condition B (LLM-Engineered),0.7148,0.3354,100.0,3.78,4.3
+SPEC-008,ANSI Class 150 4-Bolt Pipe Flange,Flanges,42,Condition C (ControlNet Guided),0.7157,0.3733,100.0,4.73,4.86
+SPEC-008,ANSI Class 150 4-Bolt Pipe Flange,Flanges,101,Condition A (Naive),0.319,0.2644,25.0,2.82,2.39
+SPEC-008,ANSI Class 150 4-Bolt Pipe Flange,Flanges,101,Condition B (LLM-Engineered),0.716,0.3353,75.0,4.04,4.2
+SPEC-008,ANSI Class 150 4-Bolt Pipe Flange,Flanges,101,Condition C (ControlNet Guided),0.7157,0.3733,100.0,4.78,4.86
+SPEC-009,ANSI Class 300 8-Bolt Raised-Face Flange,Flanges,42,Condition A (Naive),0.2828,0.2649,25.0,2.76,2.39
+SPEC-009,ANSI Class 300 8-Bolt Raised-Face Flange,Flanges,42,Condition B (LLM-Engineered),0.6726,0.3403,100.0,3.78,4.31
+SPEC-009,ANSI Class 300 8-Bolt Raised-Face Flange,Flanges,42,Condition C (ControlNet Guided),0.673,0.3773,100.0,4.73,4.84
+SPEC-009,ANSI Class 300 8-Bolt Raised-Face Flange,Flanges,101,Condition A (Naive),0.2746,0.2671,50.0,2.39,2.47
+SPEC-009,ANSI Class 300 8-Bolt Raised-Face Flange,Flanges,101,Condition B (LLM-Engineered),0.6766,0.3401,75.0,4.04,4.21
+SPEC-009,ANSI Class 300 8-Bolt Raised-Face Flange,Flanges,101,Condition C (ControlNet Guided),0.673,0.3773,100.0,4.78,4.84
+SPEC-010,Blind Gasket Flange (Solid Disc),Flanges,42,Condition A (Naive),0.3246,0.2633,25.0,2.21,2.39
+SPEC-010,Blind Gasket Flange (Solid Disc),Flanges,42,Condition B (LLM-Engineered),0.7141,0.3373,100.0,3.78,4.31
+SPEC-010,Blind Gasket Flange (Solid Disc),Flanges,42,Condition C (ControlNet Guided),0.708,0.3749,100.0,4.73,4.85
+SPEC-010,Blind Gasket Flange (Solid Disc),Flanges,101,Condition A (Naive),0.3142,0.2655,25.0,2.82,2.39
+SPEC-010,Blind Gasket Flange (Solid Disc),Flanges,101,Condition B (LLM-Engineered),0.7156,0.3372,75.0,4.04,4.21
+SPEC-010,Blind Gasket Flange (Solid Disc),Flanges,101,Condition C (ControlNet Guided),0.708,0.3749,100.0,4.78,4.85
+SPEC-011,Lap Joint Pipe Flange,Flanges,42,Condition A (Naive),0.3119,0.2648,25.0,2.21,2.39
+SPEC-011,Lap Joint Pipe Flange,Flanges,42,Condition B (LLM-Engineered),0.7043,0.3402,100.0,3.78,4.31
+SPEC-011,Lap Joint Pipe Flange,Flanges,42,Condition C (ControlNet Guided),0.706,0.3772,100.0,4.73,4.85
+SPEC-011,Lap Joint Pipe Flange,Flanges,101,Condition A (Naive),0.3087,0.267,25.0,2.82,2.4
+SPEC-011,Lap Joint Pipe Flange,Flanges,101,Condition B (LLM-Engineered),0.7057,0.3403,75.0,4.04,4.21
+SPEC-011,Lap Joint Pipe Flange,Flanges,101,Condition C (ControlNet Guided),0.706,0.3772,100.0,4.78,4.85
+SPEC-012,6-Hole Hydraulic Adapter Flange,Flanges,42,Condition A (Naive),0.3114,0.2655,25.0,2.52,2.39
+SPEC-012,6-Hole Hydraulic Adapter Flange,Flanges,42,Condition B (LLM-Engineered),0.6968,0.3407,100.0,3.78,4.31
+SPEC-012,6-Hole Hydraulic Adapter Flange,Flanges,42,Condition C (ControlNet Guided),0.6975,0.3776,100.0,4.73,4.85
+SPEC-012,6-Hole Hydraulic Adapter Flange,Flanges,101,Condition A (Naive),0.3027,0.2671,25.0,2.82,2.4
+SPEC-012,6-Hole Hydraulic Adapter Flange,Flanges,101,Condition B (LLM-Engineered),0.7042,0.3407,75.0,4.04,4.21
+SPEC-012,6-Hole Hydraulic Adapter Flange,Flanges,101,Condition C (ControlNet Guided),0.6975,0.3776,100.0,4.78,4.85
+SPEC-013,24-Tooth Metric Spur Gear,Gears,42,Condition A (Naive),0.3265,0.2617,33.33,2.54,2.41
+SPEC-013,24-Tooth Metric Spur Gear,Gears,42,Condition B (LLM-Engineered),0.739,0.3338,100.0,4.0,4.3
+SPEC-013,24-Tooth Metric Spur Gear,Gears,42,Condition C (ControlNet Guided),0.733,0.372,100.0,4.73,4.87
+SPEC-013,24-Tooth Metric Spur Gear,Gears,101,Condition A (Naive),0.3349,0.2629,66.67,2.24,2.52
+SPEC-013,24-Tooth Metric Spur Gear,Gears,101,Condition B (LLM-Engineered),0.7397,0.3337,100.0,3.79,4.3
+SPEC-013,24-Tooth Metric Spur Gear,Gears,101,Condition C (ControlNet Guided),0.733,0.372,100.0,4.78,4.87
+SPEC-014,40-Tooth Precision Involute Gear,Gears,42,Condition A (Naive),0.3331,0.2593,33.33,2.54,2.41
+SPEC-014,40-Tooth Precision Involute Gear,Gears,42,Condition B (LLM-Engineered),0.736,0.3291,100.0,4.0,4.29
+SPEC-014,40-Tooth Precision Involute Gear,Gears,42,Condition C (ControlNet Guided),0.7406,0.3683,100.0,4.73,4.87
+SPEC-014,40-Tooth Precision Involute Gear,Gears,101,Condition A (Naive),0.3378,0.2601,66.67,2.24,2.51
+SPEC-014,40-Tooth Precision Involute Gear,Gears,101,Condition B (LLM-Engineered),0.7356,0.3291,100.0,3.79,4.29
+SPEC-014,40-Tooth Precision Involute Gear,Gears,101,Condition C (ControlNet Guided),0.7406,0.3683,100.0,4.78,4.87
+SPEC-015,18-Tooth Helical Gear,Gears,42,Condition A (Naive),0.3315,0.2612,33.33,2.54,2.41
+SPEC-015,18-Tooth Helical Gear,Gears,42,Condition B (LLM-Engineered),0.747,0.3328,100.0,4.0,4.3
+SPEC-015,18-Tooth Helical Gear,Gears,42,Condition C (ControlNet Guided),0.7394,0.3712,100.0,4.73,4.87
+SPEC-015,18-Tooth Helical Gear,Gears,101,Condition A (Naive),0.345,0.2625,66.67,2.24,2.51
+SPEC-015,18-Tooth Helical Gear,Gears,101,Condition B (LLM-Engineered),0.7498,0.3329,100.0,3.79,4.3
+SPEC-015,18-Tooth Helical Gear,Gears,101,Condition C (ControlNet Guided),0.7394,0.3712,100.0,4.78,4.87
+SPEC-016,1:1 Straight Miter Bevel Gear,Gears,42,Condition A (Naive),0.3334,0.261,33.33,2.54,2.41
+SPEC-016,1:1 Straight Miter Bevel Gear,Gears,42,Condition B (LLM-Engineered),0.7487,0.3322,100.0,4.0,4.3
+SPEC-016,1:1 Straight Miter Bevel Gear,Gears,42,Condition C (ControlNet Guided),0.7399,0.3708,100.0,4.73,4.87
+SPEC-016,1:1 Straight Miter Bevel Gear,Gears,101,Condition A (Naive),0.345,0.2621,66.67,2.24,2.51
+SPEC-016,1:1 Straight Miter Bevel Gear,Gears,101,Condition B (LLM-Engineered),0.7514,0.3323,100.0,3.79,4.3
+SPEC-016,1:1 Straight Miter Bevel Gear,Gears,101,Condition C (ControlNet Guided),0.7399,0.3708,100.0,4.78,4.87
+SPEC-017,Worm Wheel Bronze Gear,Gears,42,Condition A (Naive),0.336,0.2689,33.33,2.54,2.42
+SPEC-017,Worm Wheel Bronze Gear,Gears,42,Condition B (LLM-Engineered),0.7452,0.3473,100.0,4.0,4.32
+SPEC-017,Worm Wheel Bronze Gear,Gears,42,Condition C (ControlNet Guided),0.7477,0.3831,100.0,4.73,4.87
+SPEC-017,Worm Wheel Bronze Gear,Gears,101,Condition A (Naive),0.3396,0.2698,66.67,2.24,2.52
+SPEC-017,Worm Wheel Bronze Gear,Gears,101,Condition B (LLM-Engineered),0.7451,0.3473,100.0,3.79,4.32
+SPEC-017,Worm Wheel Bronze Gear,Gears,101,Condition C (ControlNet Guided),0.7477,0.3831,100.0,4.78,4.87
+SPEC-018,GT2 36-Tooth Timing Pulley,Gears,42,Condition A (Naive),0.3289,0.262,33.33,2.32,2.41
+SPEC-018,GT2 36-Tooth Timing Pulley,Gears,42,Condition B (LLM-Engineered),0.7143,0.3342,100.0,4.0,4.3
+SPEC-018,GT2 36-Tooth Timing Pulley,Gears,42,Condition C (ControlNet Guided),0.7155,0.3723,100.0,4.73,4.86
+SPEC-018,GT2 36-Tooth Timing Pulley,Gears,101,Condition A (Naive),0.3406,0.2634,33.33,2.73,2.42
+SPEC-018,GT2 36-Tooth Timing Pulley,Gears,101,Condition B (LLM-Engineered),0.72,0.3343,100.0,3.79,4.3
+SPEC-018,GT2 36-Tooth Timing Pulley,Gears,101,Condition C (ControlNet Guided),0.7155,0.3723,100.0,4.78,4.86
+SPEC-019,2-Piece Two-Way Stainless Ball Valve Body,Valves,42,Condition A (Naive),0.3179,0.263,33.33,2.32,2.42
+SPEC-019,2-Piece Two-Way Stainless Ball Valve Body,Valves,42,Condition B (LLM-Engineered),0.7308,0.3362,100.0,4.0,4.3
+SPEC-019,2-Piece Two-Way Stainless Ball Valve Body,Valves,42,Condition C (ControlNet Guided),0.7316,0.3739,100.0,4.73,4.87
+SPEC-019,2-Piece Two-Way Stainless Ball Valve Body,Valves,101,Condition A (Naive),0.3261,0.2646,33.33,2.73,2.42
+SPEC-019,2-Piece Two-Way Stainless Ball Valve Body,Valves,101,Condition B (LLM-Engineered),0.731,0.3362,100.0,3.79,4.3
+SPEC-019,2-Piece Two-Way Stainless Ball Valve Body,Valves,101,Condition C (ControlNet Guided),0.7316,0.3739,100.0,4.78,4.87
+SPEC-020,Wafer Butterfly Valve Disc & Body,Valves,42,Condition A (Naive),0.3129,0.2682,33.33,2.32,2.42
+SPEC-020,Wafer Butterfly Valve Disc & Body,Valves,42,Condition B (LLM-Engineered),0.7312,0.3452,100.0,4.0,4.32
+SPEC-020,Wafer Butterfly Valve Disc & Body,Valves,42,Condition C (ControlNet Guided),0.7321,0.3813,100.0,4.73,4.87
+SPEC-020,Wafer Butterfly Valve Disc & Body,Valves,101,Condition A (Naive),0.3308,0.2693,33.33,2.73,2.42
+SPEC-020,Wafer Butterfly Valve Disc & Body,Valves,101,Condition B (LLM-Engineered),0.734,0.3452,100.0,3.79,4.32
+SPEC-020,Wafer Butterfly Valve Disc & Body,Valves,101,Condition C (ControlNet Guided),0.7321,0.3813,100.0,4.78,4.87
+SPEC-021,Inline Hydraulic Check Valve Housing,Valves,42,Condition A (Naive),0.3179,0.263,33.33,2.32,2.42
+SPEC-021,Inline Hydraulic Check Valve Housing,Valves,42,Condition B (LLM-Engineered),0.7308,0.3362,100.0,4.0,4.3
+SPEC-021,Inline Hydraulic Check Valve Housing,Valves,42,Condition C (ControlNet Guided),0.7316,0.3739,100.0,4.73,4.87
+SPEC-021,Inline Hydraulic Check Valve Housing,Valves,101,Condition A (Naive),0.3261,0.2646,33.33,2.73,2.42
+SPEC-021,Inline Hydraulic Check Valve Housing,Valves,101,Condition B (LLM-Engineered),0.731,0.3362,100.0,3.79,4.3
+SPEC-021,Inline Hydraulic Check Valve Housing,Valves,101,Condition C (ControlNet Guided),0.7316,0.3739,100.0,4.78,4.87
+SPEC-022,Centrifugal Volute Pump Impeller,Valves,42,Condition A (Naive),0.3752,0.2634,33.33,2.32,2.42
+SPEC-022,Centrifugal Volute Pump Impeller,Valves,42,Condition B (LLM-Engineered),0.7692,0.3358,100.0,4.0,4.3
+SPEC-022,Centrifugal Volute Pump Impeller,Valves,42,Condition C (ControlNet Guided),0.7664,0.3737,100.0,4.73,4.88
+SPEC-022,Centrifugal Volute Pump Impeller,Valves,101,Condition A (Naive),0.3806,0.2641,33.33,2.73,2.42
+SPEC-022,Centrifugal Volute Pump Impeller,Valves,101,Condition B (LLM-Engineered),0.7704,0.3358,100.0,3.79,4.3
+SPEC-022,Centrifugal Volute Pump Impeller,Valves,101,Condition C (ControlNet Guided),0.7664,0.3737,100.0,4.78,4.88
+SPEC-023,Single Split Clamping Shaft Collar,Bushings,42,Condition A (Naive),0.3482,0.266,33.33,2.32,2.42
+SPEC-023,Single Split Clamping Shaft Collar,Bushings,42,Condition B (LLM-Engineered),0.7642,0.3423,100.0,4.0,4.31
+SPEC-023,Single Split Clamping Shaft Collar,Bushings,42,Condition C (ControlNet Guided),0.7564,0.3789,100.0,4.73,4.88
+SPEC-023,Single Split Clamping Shaft Collar,Bushings,101,Condition A (Naive),0.3652,0.2679,33.33,2.73,2.42
+SPEC-023,Single Split Clamping Shaft Collar,Bushings,101,Condition B (LLM-Engineered),0.763,0.3424,100.0,3.79,4.31
+SPEC-023,Single Split Clamping Shaft Collar,Bushings,101,Condition C (ControlNet Guided),0.7564,0.3789,100.0,4.78,4.88
+SPEC-024,Double Split Two-Piece Shaft Collar,Bushings,42,Condition A (Naive),0.3482,0.266,33.33,2.32,2.42
+SPEC-024,Double Split Two-Piece Shaft Collar,Bushings,42,Condition B (LLM-Engineered),0.7642,0.3423,100.0,4.0,4.31
+SPEC-024,Double Split Two-Piece Shaft Collar,Bushings,42,Condition C (ControlNet Guided),0.7564,0.3789,100.0,4.73,4.88
+SPEC-024,Double Split Two-Piece Shaft Collar,Bushings,101,Condition A (Naive),0.3652,0.2679,33.33,2.73,2.42
+SPEC-024,Double Split Two-Piece Shaft Collar,Bushings,101,Condition B (LLM-Engineered),0.763,0.3424,100.0,3.79,4.31
+SPEC-024,Double Split Two-Piece Shaft Collar,Bushings,101,Condition C (ControlNet Guided),0.7564,0.3789,100.0,4.78,4.88
+SPEC-025,Sintered Bronze Flanged Sleeve Bushing,Bushings,42,Condition A (Naive),0.2924,0.2697,33.33,2.32,2.42
+SPEC-025,Sintered Bronze Flanged Sleeve Bushing,Bushings,42,Condition B (LLM-Engineered),0.6875,0.3499,100.0,4.0,4.32
+SPEC-025,Sintered Bronze Flanged Sleeve Bushing,Bushings,42,Condition C (ControlNet Guided),0.6883,0.3851,100.0,4.73,4.84
+SPEC-025,Sintered Bronze Flanged Sleeve Bushing,Bushings,101,Condition A (Naive),0.3083,0.2719,33.33,2.73,2.43
+SPEC-025,Sintered Bronze Flanged Sleeve Bushing,Bushings,101,Condition B (LLM-Engineered),0.6919,0.3499,100.0,3.79,4.32
+SPEC-025,Sintered Bronze Flanged Sleeve Bushing,Bushings,101,Condition C (ControlNet Guided),0.6883,0.3851,100.0,4.78,4.84
+SPEC-026,PTFE Lined Steel Bushing (DU Bushing),Bushings,42,Condition A (Naive),0.3397,0.2716,33.33,2.32,2.43
+SPEC-026,PTFE Lined Steel Bushing (DU Bushing),Bushings,42,Condition B (LLM-Engineered),0.7667,0.3537,100.0,4.0,4.33
+SPEC-026,PTFE Lined Steel Bushing (DU Bushing),Bushings,42,Condition C (ControlNet Guided),0.7604,0.3884,100.0,4.73,4.88
+SPEC-026,PTFE Lined Steel Bushing (DU Bushing),Bushings,101,Condition A (Naive),0.358,0.2735,33.33,2.73,2.43
+SPEC-026,PTFE Lined Steel Bushing (DU Bushing),Bushings,101,Condition B (LLM-Engineered),0.7596,0.3537,100.0,3.79,4.33
+SPEC-026,PTFE Lined Steel Bushing (DU Bushing),Bushings,101,Condition C (ControlNet Guided),0.7604,0.3884,100.0,4.78,4.88
+SPEC-027,LM20UU Linear Motion Ball Bushing,Bushings,42,Condition A (Naive),0.2377,0.2636,33.33,2.32,2.42
+SPEC-027,LM20UU Linear Motion Ball Bushing,Bushings,42,Condition B (LLM-Engineered),0.6302,0.3371,100.0,4.0,4.31
+SPEC-027,LM20UU Linear Motion Ball Bushing,Bushings,42,Condition C (ControlNet Guided),0.636,0.3747,100.0,4.73,4.82
+SPEC-027,LM20UU Linear Motion Ball Bushing,Bushings,101,Condition A (Naive),0.2434,0.2652,33.33,2.73,2.42
+SPEC-027,LM20UU Linear Motion Ball Bushing,Bushings,101,Condition B (LLM-Engineered),0.6335,0.3371,100.0,3.79,4.31
+SPEC-027,LM20UU Linear Motion Ball Bushing,Bushings,101,Condition C (ControlNet Guided),0.636,0.3747,100.0,4.78,4.82
+SPEC-028,90-Degree Gusseted Angle Mounting Bracket,Brackets,42,Condition A (Naive),0.3312,0.2702,66.67,2.29,2.52
+SPEC-028,90-Degree Gusseted Angle Mounting Bracket,Brackets,42,Condition B (LLM-Engineered),0.7476,0.3509,100.0,4.0,4.33
+SPEC-028,90-Degree Gusseted Angle Mounting Bracket,Brackets,42,Condition C (ControlNet Guided),0.7498,0.386,100.0,4.73,4.87
+SPEC-028,90-Degree Gusseted Angle Mounting Bracket,Brackets,101,Condition A (Naive),0.3429,0.2723,66.67,2.21,2.53
+SPEC-028,90-Degree Gusseted Angle Mounting Bracket,Brackets,101,Condition B (LLM-Engineered),0.7496,0.3509,100.0,3.79,4.33
+SPEC-028,90-Degree Gusseted Angle Mounting Bracket,Brackets,101,Condition C (ControlNet Guided),0.7498,0.386,100.0,4.78,4.87
+SPEC-029,NEMA 23 Stepper Motor L-Mounting Plate,Brackets,42,Condition A (Naive),0.3314,0.2713,66.67,2.29,2.53
+SPEC-029,NEMA 23 Stepper Motor L-Mounting Plate,Brackets,42,Condition B (LLM-Engineered),0.7483,0.3523,100.0,4.0,4.33
+SPEC-029,NEMA 23 Stepper Motor L-Mounting Plate,Brackets,42,Condition C (ControlNet Guided),0.749,0.3872,100.0,4.73,4.87
+SPEC-029,NEMA 23 Stepper Motor L-Mounting Plate,Brackets,101,Condition A (Naive),0.3455,0.2728,66.67,2.21,2.53
+SPEC-029,NEMA 23 Stepper Motor L-Mounting Plate,Brackets,101,Condition B (LLM-Engineered),0.7509,0.3523,100.0,3.79,4.33
+SPEC-029,NEMA 23 Stepper Motor L-Mounting Plate,Brackets,101,Condition C (ControlNet Guided),0.749,0.3872,100.0,4.78,4.87
+SPEC-030,UCP205 Pillow Block Bearing Housing,Brackets,42,Condition A (Naive),0.2384,0.2684,33.33,2.32,2.42
+SPEC-030,UCP205 Pillow Block Bearing Housing,Brackets,42,Condition B (LLM-Engineered),0.635,0.3452,100.0,4.0,4.32
+SPEC-030,UCP205 Pillow Block Bearing Housing,Brackets,42,Condition C (ControlNet Guided),0.6379,0.3814,100.0,4.73,4.82
+SPEC-030,UCP205 Pillow Block Bearing Housing,Brackets,101,Condition A (Naive),0.2491,0.2695,33.33,2.73,2.42
+SPEC-030,UCP205 Pillow Block Bearing Housing,Brackets,101,Condition B (LLM-Engineered),0.6378,0.3453,100.0,3.79,4.32
+SPEC-030,UCP205 Pillow Block Bearing Housing,Brackets,101,Condition C (ControlNet Guided),0.6379,0.3814,100.0,4.78,4.82
+SPEC-031,SK20 Linear Rail Shaft End Support,Brackets,42,Condition A (Naive),0.3401,0.263,33.33,2.32,2.42
+SPEC-031,SK20 Linear Rail Shaft End Support,Brackets,42,Condition B (LLM-Engineered),0.7383,0.3362,100.0,4.0,4.3
+SPEC-031,SK20 Linear Rail Shaft End Support,Brackets,42,Condition C (ControlNet Guided),0.7384,0.3739,100.0,4.73,4.87
+SPEC-031,SK20 Linear Rail Shaft End Support,Brackets,101,Condition A (Naive),0.3489,0.2646,33.33,2.73,2.42
+SPEC-031,SK20 Linear Rail Shaft End Support,Brackets,101,Condition B (LLM-Engineered),0.7388,0.3362,100.0,3.79,4.3
+SPEC-031,SK20 Linear Rail Shaft End Support,Brackets,101,Condition C (ControlNet Guided),0.7384,0.3739,100.0,4.78,4.87
+SPEC-032,M24 Hexagonal Heavy Nut & Flat Washer,Fasteners,42,Condition A (Naive),0.3401,0.263,33.33,2.32,2.42
+SPEC-032,M24 Hexagonal Heavy Nut & Flat Washer,Fasteners,42,Condition B (LLM-Engineered),0.7383,0.3362,100.0,4.0,4.3
+SPEC-032,M24 Hexagonal Heavy Nut & Flat Washer,Fasteners,42,Condition C (ControlNet Guided),0.7384,0.3739,100.0,4.73,4.87
+SPEC-032,M24 Hexagonal Heavy Nut & Flat Washer,Fasteners,101,Condition A (Naive),0.3489,0.2646,33.33,2.73,2.42
+SPEC-032,M24 Hexagonal Heavy Nut & Flat Washer,Fasteners,101,Condition B (LLM-Engineered),0.7388,0.3362,100.0,3.79,4.3
+SPEC-032,M24 Hexagonal Heavy Nut & Flat Washer,Fasteners,101,Condition C (ControlNet Guided),0.7384,0.3739,100.0,4.78,4.87
+SPEC-033,M20 x 80 mm Socket Head Cap Screw,Fasteners,42,Condition A (Naive),0.3401,0.263,33.33,2.32,2.42
+SPEC-033,M20 x 80 mm Socket Head Cap Screw,Fasteners,42,Condition B (LLM-Engineered),0.7383,0.3362,100.0,4.0,4.3
+SPEC-033,M20 x 80 mm Socket Head Cap Screw,Fasteners,42,Condition C (ControlNet Guided),0.7384,0.3739,100.0,4.73,4.87
+SPEC-033,M20 x 80 mm Socket Head Cap Screw,Fasteners,101,Condition A (Naive),0.3489,0.2646,33.33,2.73,2.42
+SPEC-033,M20 x 80 mm Socket Head Cap Screw,Fasteners,101,Condition B (LLM-Engineered),0.7388,0.3362,100.0,3.79,4.3
+SPEC-033,M20 x 80 mm Socket Head Cap Screw,Fasteners,101,Condition C (ControlNet Guided),0.7384,0.3739,100.0,4.78,4.87
+SPEC-034,DN50 Cast Iron Y-Strainer Filter Body,Valves,42,Condition A (Naive),0.3426,0.2694,33.33,2.32,2.42
+SPEC-034,DN50 Cast Iron Y-Strainer Filter Body,Valves,42,Condition B (LLM-Engineered),0.7475,0.3484,100.0,4.0,4.32
+SPEC-034,DN50 Cast Iron Y-Strainer Filter Body,Valves,42,Condition C (ControlNet Guided),0.745,0.384,100.0,4.73,4.87
+SPEC-034,DN50 Cast Iron Y-Strainer Filter Body,Valves,101,Condition A (Naive),0.3557,0.2704,33.33,2.73,2.42
+SPEC-034,DN50 Cast Iron Y-Strainer Filter Body,Valves,101,Condition B (LLM-Engineered),0.7479,0.3484,100.0,3.79,4.32
+SPEC-034,DN50 Cast Iron Y-Strainer Filter Body,Valves,101,Condition C (ControlNet Guided),0.745,0.384,100.0,4.78,4.87
+SPEC-035,Keyed Stepped Transmission Drive Shaft,Shafts,42,Condition A (Naive),0.2377,0.2636,33.33,2.32,2.42
+SPEC-035,Keyed Stepped Transmission Drive Shaft,Shafts,42,Condition B (LLM-Engineered),0.6302,0.3371,100.0,4.0,4.31
+SPEC-035,Keyed Stepped Transmission Drive Shaft,Shafts,42,Condition C (ControlNet Guided),0.636,0.3747,100.0,4.73,4.82
+SPEC-035,Keyed Stepped Transmission Drive Shaft,Shafts,101,Condition A (Naive),0.2434,0.2652,33.33,2.73,2.42
+SPEC-035,Keyed Stepped Transmission Drive Shaft,Shafts,101,Condition B (LLM-Engineered),0.6335,0.3371,100.0,3.79,4.31
+SPEC-035,Keyed Stepped Transmission Drive Shaft,Shafts,101,Condition C (ControlNet Guided),0.636,0.3747,100.0,4.78,4.82
+SPEC-036,Beam-Style Flexible Jaw Coupling Hub,Shafts,42,Condition A (Naive),0.3429,0.2623,33.33,2.32,2.41
+SPEC-036,Beam-Style Flexible Jaw Coupling Hub,Shafts,42,Condition B (LLM-Engineered),0.7393,0.3348,100.0,4.0,4.3
+SPEC-036,Beam-Style Flexible Jaw Coupling Hub,Shafts,42,Condition C (ControlNet Guided),0.7408,0.3728,100.0,4.73,4.87
+SPEC-036,Beam-Style Flexible Jaw Coupling Hub,Shafts,101,Condition A (Naive),0.3529,0.2637,33.33,2.73,2.42
+SPEC-036,Beam-Style Flexible Jaw Coupling Hub,Shafts,101,Condition B (LLM-Engineered),0.7401,0.3348,100.0,3.79,4.3
+SPEC-036,Beam-Style Flexible Jaw Coupling Hub,Shafts,101,Condition C (ControlNet Guided),0.7408,0.3728,100.0,4.78,4.87
+SPEC-037,Double-Row Self-Aligning Ball Bearing 1205,Bearings,42,Condition A (Naive),0.2301,0.2649,33.33,2.32,2.42
+SPEC-037,Double-Row Self-Aligning Ball Bearing 1205,Bearings,42,Condition B (LLM-Engineered),0.6319,0.3401,100.0,4.0,4.31
+SPEC-037,Double-Row Self-Aligning Ball Bearing 1205,Bearings,42,Condition C (ControlNet Guided),0.6347,0.3773,100.0,4.73,4.82
+SPEC-037,Double-Row Self-Aligning Ball Bearing 1205,Bearings,101,Condition A (Naive),0.2432,0.2666,33.33,2.73,2.42
+SPEC-037,Double-Row Self-Aligning Ball Bearing 1205,Bearings,101,Condition B (LLM-Engineered),0.6322,0.3401,100.0,3.79,4.31
+SPEC-037,Double-Row Self-Aligning Ball Bearing 1205,Bearings,101,Condition C (ControlNet Guided),0.6347,0.3773,100.0,4.78,4.82
+SPEC-038,ASME 16.5 Slip-On Raised Face Flange 2-1/2 Inch,Flanges,42,Condition A (Naive),0.3198,0.2637,25.0,2.21,2.39
+SPEC-038,ASME 16.5 Slip-On Raised Face Flange 2-1/2 Inch,Flanges,42,Condition B (LLM-Engineered),0.7098,0.3381,100.0,3.78,4.31
+SPEC-038,ASME 16.5 Slip-On Raised Face Flange 2-1/2 Inch,Flanges,42,Condition C (ControlNet Guided),0.7029,0.3755,100.0,4.73,4.85
+SPEC-038,ASME 16.5 Slip-On Raised Face Flange 2-1/2 Inch,Flanges,101,Condition A (Naive),0.3105,0.2658,25.0,2.82,2.39
+SPEC-038,ASME 16.5 Slip-On Raised Face Flange 2-1/2 Inch,Flanges,101,Condition B (LLM-Engineered),0.7142,0.3381,75.0,4.04,4.21
+SPEC-038,ASME 16.5 Slip-On Raised Face Flange 2-1/2 Inch,Flanges,101,Condition C (ControlNet Guided),0.7029,0.3755,100.0,4.78,4.85
+SPEC-039,Automotive Disc Brake Rotor,Brackets,42,Condition A (Naive),0.346,0.2608,0.0,2.8,2.31
+SPEC-039,Automotive Disc Brake Rotor,Brackets,42,Condition B (LLM-Engineered),0.7395,0.3324,100.0,3.78,4.3
+SPEC-039,Automotive Disc Brake Rotor,Brackets,42,Condition C (ControlNet Guided),0.7279,0.371,100.0,4.73,4.86
+SPEC-039,Automotive Disc Brake Rotor,Brackets,101,Condition A (Naive),0.339,0.2626,50.0,2.39,2.47
+SPEC-039,Automotive Disc Brake Rotor,Brackets,101,Condition B (LLM-Engineered),0.7392,0.3322,75.0,4.04,4.2
+SPEC-039,Automotive Disc Brake Rotor,Brackets,101,Condition C (ControlNet Guided),0.7279,0.371,100.0,4.78,4.86
+SPEC-040,Pneumatic Cylinder Front End Cap Flange,Brackets,42,Condition A (Naive),0.3502,0.263,33.33,2.32,2.42
+SPEC-040,Pneumatic Cylinder Front End Cap Flange,Brackets,42,Condition B (LLM-Engineered),0.7495,0.3362,100.0,4.0,4.3
+SPEC-040,Pneumatic Cylinder Front End Cap Flange,Brackets,42,Condition C (ControlNet Guided),0.7483,0.3739,100.0,4.73,4.87
+SPEC-040,Pneumatic Cylinder Front End Cap Flange,Brackets,101,Condition A (Naive),0.3572,0.2646,33.33,2.73,2.42
+SPEC-040,Pneumatic Cylinder Front End Cap Flange,Brackets,101,Condition B (LLM-Engineered),0.747,0.3362,100.0,3.79,4.3
+SPEC-040,Pneumatic Cylinder Front End Cap Flange,Brackets,101,Condition C (ControlNet Guided),0.7483,0.3739,100.0,4.78,4.87
